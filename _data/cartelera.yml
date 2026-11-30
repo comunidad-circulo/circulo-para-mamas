@@ -1,31 +1,17 @@
-mes: Noviembre
+mes: Diciembre
 anio: 2026
 
 temas:
-  - fecha: "03"
-    titulo: "¿Hay sitio para el encuentro en nuestra casa?"
-    categoria: "Vida familiar"
-    categoria_id: "vida-familiar"
-    descripcion: "Dios nos invita al encuentro y a hacer espacio para los demás, nuestra casa es una escuela de comunión."
-    imagen: "/assets/images/temas/haciendo_lugar.webp"
-
-  - fecha: "10"
-    titulo: "Calendario litúrgico"
+  - fecha: "01"
+    titulo: "La humildad, fuente de alegría"
     categoria: "Virtudes"
     categoria_id: "virtudes"
-    descripcion: "Nuevos inicios, nuevas oportunidades, nuevos caminos."
-    imagen: "/assets/images/temas/calendario_liturgico.webp"
+    descripcion: "Reconocernos pequeñas ante Dios no nos resta valor, nos abre el camino hacia la verdadera alegría."
+    imagen: "/assets/images/temas/flor_peque_gran_campo.webp"
 
-  - fecha: "17"
-    titulo: "¿El amor caduca?"
-    categoria: "Matrimonio"
-    categoria_id: "matrimonio"
-    descripcion: "El amor está llamado a ir más allá de las emociones."
-    imagen: "/assets/images/temas/pan_temporizador.webp"
-
-  - fecha: "24"
+  - fecha: "08"
     titulo: "Próximamente"
-    categoria: "Vida espiritual"
-    categoria_id: "vida-espiritual"
+    categoria: "Virtudes"
+    categoria_id: "virtudes"
     descripcion: " "
-    imagen: "/assets/images/temas/proximamente_3.webp"
+    imagen: "/assets/images/temas/proximamente_2.webp"
